@@ -44,7 +44,7 @@ public class Segment {
         double t = (double) ((x1 - x3) * (y3 - y4) - (y1 - y3) * (x3 - x4)) / d;
         double u = (double) ((x1 - x2) * (y1 - y3) - (y1 - y2) * (x1 - x3)) / d;
 
-        // точка перетину лежить на обох відрізках тільки якщо t та u в межах від 0 до 1
+        // Точка перетину лежить на обох відрізках тільки якщо t та u в межах від 0 до 1
         if (t >= 0 && t <= 1 && u >= 0 && u <= 1) {
             int intersectX = (int) (x1 + t * (x2 - x1));
             int intersectY = (int) (y1 + t * (y2 - y1));

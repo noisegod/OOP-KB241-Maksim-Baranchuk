@@ -12,7 +12,7 @@ public class Triangle {
 
         //чи існує трикутник
         if (this.area() == 0) {
-            throw new IllegalArgumentException("Трикутник не існує або вироджений!");
+            throw new IllegalArgumentException("трикутник не існує або вироджений!");
         }
     }
 

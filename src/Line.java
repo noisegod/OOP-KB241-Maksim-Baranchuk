@@ -3,7 +3,7 @@ public class Line {
     public int k;
     public int b;
 
-    // конструктор для створення лінії через new Line(k, b)
+    // Конструктор для створення лінії через new Line(k, b)
     public Line(int k, int b) {
         this.k = k;
         this.b = b;

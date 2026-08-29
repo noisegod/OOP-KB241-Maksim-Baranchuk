@@ -3,7 +3,7 @@ public class Main {
     public static void main(String[] args) {
         //сканер для зчитування з клавіатури
         Scanner scan = new Scanner(System.in);
-        //зчитуємо дані для першої лінії (k1 та b1)
+        //Зчитуємо дані для першої лінії (k1 та b1)
         int k1 = scan.nextInt();
         int b1 = scan.nextInt();
         Line line1 = new Line(k1, b1);

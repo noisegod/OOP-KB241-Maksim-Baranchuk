@@ -5,7 +5,7 @@ public class Main3 {
         Point p2 = new Point(0, 6);
         Point p3 = new Point(6, 0);
 
-        //об'єкт трикутника через наші точки
+        //Об'єкт трикутника через наші точки
         Triangle tri = new Triangle(p1, p2, p3);
 
         //Перевіряємо площу

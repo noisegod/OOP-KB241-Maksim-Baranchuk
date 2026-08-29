@@ -5,7 +5,7 @@ public class Main2 {
         Point p2 = new Point(4, 4);
         Segment seg1 = new Segment(p1, p2);
 
-        //для другого відрізка які його перетинають
+        //Для другого відрізка які його перетинають
         Point p3 = new Point(0, 4);
         Point p4 = new Point(4, 0);
         Segment seg2 = new Segment(p3, p4);
